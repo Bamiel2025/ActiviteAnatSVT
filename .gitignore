@@ -1,0 +1,24 @@
+# ============================================================================
+# .gitignore — ActiviteAnatSVT (Protection fichiers enseignant & secrets)
+# ============================================================================
+
+# Fichiers locaux réservés à l'enseignant (JAMAIS publiés sur GitHub)
+config.secret.js
+*.secret.*
+Code.gs
+google-apps-script.gs
+prof-dashboard.html
+GUIDE_GOOGLE_SHEET.md
+
+# Sources non bundlées / copies base64 locales (file:// uniquement ; GitHub Pages charge les .glb binaires + viewer3d.bundle.js)
+viewer3d.js
+vendor/three/
+models/*.b64.js
+
+# Fichiers temporaires et exports
+*.csv
+*.tsv
+*.log
+*.pdf
+.DS_Store
+Thumbs.db
